@@ -152,3 +152,10 @@ h1 em { color: var(--clay); font-weight: 400; }
     font-size: .72rem;
   }
 }
+
+/* Keep the section lists beside their headings on wide screens. */
+@media (min-width: 761px) {
+  .statement, .nature { padding: clamp(4.5rem, 7vw, 6rem) 0; }
+  .statement-list, .nature-notes { margin: 2.5rem 0 0; }
+  .statement-list li, .nature-notes span { font-size: clamp(1.45rem, 1.8vw, 1.7rem); }
+}
