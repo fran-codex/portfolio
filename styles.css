@@ -74,11 +74,8 @@ h1 em { color: var(--clay); font-weight: 400; }
 .encantada-grid__place { display: block; width: 100%; height: auto; }
 .encantada-grid__detail { display: block; width: 100%; height: 240px; object-fit: cover; object-position: center; }
 .case-gallery { grid-template-columns: 1.1fr .9fr; margin-right: clamp(0rem, 6vw, 4.5rem); background: #d6e0cf; border-radius: 5.5rem 0 0 0; overflow: hidden; }
-.gallery-grid { position: relative; min-height: 100%; margin: 0; padding: clamp(1.4rem, 3vw, 2.5rem); overflow: hidden; background: #b9ceb5; border-radius: 5rem 0 0 0; }
-.gallery-grid::before { content: "KERANA / GALLERY"; position: absolute; top: 1.6rem; left: 2rem; z-index: 2; color: var(--forest); font-family: "DM Mono", monospace; font-size: .65rem; letter-spacing: .1em; }
-.gallery-grid img { position: absolute; display: block; width: 79%; border: 1px solid rgba(20, 58, 53, .35); box-shadow: 1rem 1rem 0 rgba(8, 60, 58, .22); }
-.gallery-grid__admin { top: 5rem; left: 2rem; transform: rotate(-3deg); }
-.gallery-grid__planning { right: -8%; bottom: 1.8rem; transform: rotate(4deg); }
+.gallery-grid { display: grid; place-items: center; min-height: 100%; margin: 0; overflow: hidden; background: #b9ceb5; border-radius: 5rem 0 0 0; }
+.gallery-grid img { display: block; width: min(88%, 500px); height: auto; }
 .nature { padding: clamp(4.5rem, 7vw, 6rem) 0; color: var(--cream); background: linear-gradient(125deg, var(--forest), #1b5147); }
 .nature p:last-child { max-width: 550px; font-size: 1.08rem; }
 .contact { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(280px, .65fr); gap: clamp(2.5rem, 7vw, 8rem); align-items: center; padding: clamp(3.5rem, 6vw, 5.5rem) 0; }
@@ -115,8 +112,6 @@ h1 em { color: var(--clay); font-weight: 400; }
   .case-mark, .encantada-grid, .gallery-grid { min-height: 315px; border-radius: 0; }
   .case-mark { border-radius: 0 5rem 0 0; }
   .gallery-grid { min-height: 360px; }
-  .gallery-grid__admin { top: 4.6rem; left: 1.1rem; }
-  .gallery-grid__planning { bottom: 1.1rem; }
   .case-content { min-height: 420px; }
   .case-cuida .case-content { order: 2; }
   .case-visual { min-height: 300px; margin: 1.5rem; }
