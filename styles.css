@@ -132,3 +132,23 @@ h1 em { color: var(--clay); font-weight: 400; }
   .case-mark img { transition: transform .5s cubic-bezier(.2,.7,.2,1); }
   .case:hover .case-mark img { transform: rotate(-7deg) scale(1.05); }
 }
+/* Compact mobile asides so the label and list read as one unit. */
+@media (max-width: 760px) {
+  .statement-aside, .nature-aside {
+    align-self: auto;
+    min-height: 0;
+    gap: 1.35rem;
+  }
+  .statement-list, .nature-notes {
+    margin: 0;
+    max-width: none;
+  }
+  .statement-list li, .nature-notes span {
+    font-size: clamp(1.55rem, 7vw, 2rem);
+    line-height: 1.02;
+  }
+  .statement-list span, .nature-notes i {
+    padding-top: .35rem;
+    font-size: .72rem;
+  }
+}
